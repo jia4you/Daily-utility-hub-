@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Utility Hub</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 1rem;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #007BFF;
+    }
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .tool {
+      background: #f0f8ff;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .tool:hover {
+      background: #e0efff;
+      cursor: pointer;
+    }
+    .tool h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: #333;
+    }
+    .tool p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📱 Daily Utility Hub</h1>
+    <div class="tools">
+      <div class="tool" onclick="window.open('https://www.calculator.net', '_blank')">
+        <h2>🧮 Calculator</h2>
+        <p>Perform basic and scientific calculations.</p>
+      </div>
+      <div class="tool" onclick="window.open('https://translate.google.com', '_blank')">
+        <h2>🌐 Translator</h2>
+        <p>Translate between multiple languages instantly.</p>
+      </div>
+      <div class="tool" onclick="window.open('https://www.worldtimebuddy.com', '_blank')">
+        <h2>🕒 World Clock</h2>
+        <p>Check time across different time zones.</p>
+      </div>
+      <div class="tool" onclick="window.open('https://www.unitconverters.net', '_blank')">
+        <h2>📏 Unit Converter</h2>
+        <p>Convert units like length, mass, temperature.</p>
+      </div>
+      <div class="tool" onclick="window.open('https://speedtest.net', '_blank')">
+        <h2>📶 Speed Test</h2>
+        <p>Test your internet speed easily.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
